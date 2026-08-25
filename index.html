@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#0f0d2b" />
+    <title>VIRA / your little universe</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <canvas id="space" aria-hidden="true"></canvas>
+    <div class="grain" aria-hidden="true"></div>
+
+    <section class="welcome-screen" id="welcomeScreen" aria-label="Welcome screen">
+      <div class="welcome-orbit welcome-orbit-one"></div>
+      <div class="welcome-orbit welcome-orbit-two"></div>
+      <div class="welcome-star">✦</div>
+      <div class="welcome-content">
+        <p class="welcome-kicker">private universe / 01</p>
+        <h2>Hi, Vira<span>♡</span></h2>
+        <p class="welcome-copy">A little place where your photos become stars and every orbit feels like home.</p>
+        <button class="enter-button" id="enterButton">enter your universe <span>↗</span></button>
+        <p class="welcome-footnote">made softly, just for you</p>
+      </div>
+    </section>
+
+    <header class="topbar">
+      <a class="brand" href="#top" aria-label="Vira's little universe"><span class="brand-mark">✦</span><span>FOR VIRA</span></a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a class="nav-link active" href="#orbit">orbit</a>
+        <a class="nav-link" href="#moods">moods</a>
+        <a class="nav-link" href="#notes">notes</a>
+        <a class="nav-link" href="#gallery">gallery</a>
+        <a class="nav-link" href="#memories">memories</a>
+      </nav>
+      <div class="topbar-right">
+        <span class="status"><span class="status-dot"></span> orbit online</span>
+        <button class="icon-button" id="soundButton" aria-label="Putar musik latar" title="Putar musik latar">◒</button>
+      </div>
+    </header>
+
+    <main id="top">
+      <section class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="eyebrow-line"></span> a tiny universe made for Vira</p>
+          <h1>Vira makes<br />the stars <em>blush.</em></h1>
+          <p class="intro">This little galaxy is yours, Vira. Move your cursor, make a wish, and let the stars arrange themselves around you.</p>
+          <div class="hero-actions">
+            <button class="primary-button" id="wishButton">Make a wish, Vira <span>↗</span></button>
+            <button class="text-button" id="surpriseButton">surprise me <span>✦</span></button>
+          </div>
+          <div class="signature"><span class="signature-heart">♡</span><span>for Vira, who makes ordinary feel magical</span></div>
+        </div>
+
+        <div class="orbit-stage" id="orbit" aria-label="Interactive galaxy visualization">
+          <div class="orbit-label orbit-label-top">VIRA + THE UNIVERSE</div>
+          <div class="planet planet-main"><span class="planet-shine"></span></div>
+          <div class="orbit orbit-one"><span class="satellite satellite-one"><img class="photo-one" src="03C8BE7C-FECF-4498-B5C5-0EEB797335BB_1_105_c.jpeg" alt="Vira tersenyum di antara bintang" /></span></div>
+          <div class="orbit orbit-two"><span class="satellite satellite-two photo-satellite"><img class="photo-two" src="2298F759-F0AB-40B2-8171-379B64034B9F_1_105_c.jpeg" alt="Foto Vira berbintang" /></span></div>
+          <div class="orbit orbit-three"><span class="satellite satellite-three photo-satellite"><img class="photo-three" src="4098838F-2059-4D4F-AB49-FE41DBE53D04_1_105_c.jpeg" alt="Foto Vira di orbit ketiga" /></span></div>
+          <div class="orbit-note note-one"><span>01</span> stay curious</div>
+          <div class="orbit-note note-two"><span>02</span> keep glowing</div>
+          <div class="orbit-cross cross-one">+</div>
+          <div class="orbit-cross cross-two">+</div>
+          <div class="orbit-label orbit-label-bottom">∞ VIRA ENERGY INDEX</div>
+        </div>
+      </section>
+
+      <section class="lower-section" id="moods" aria-label="Cosmic mood controls">
+        <div class="section-heading"><span>01</span><h2>Choose your cosmic mood</h2></div>
+        <div class="mood-controls">
+          <button class="mood active" data-mood="rose"><span class="mood-swatch rose"></span><span>rose nebula</span></button>
+          <button class="mood" data-mood="mint"><span class="mood-swatch mint"></span><span>mint moon</span></button>
+          <button class="mood" data-mood="honey"><span class="mood-swatch honey"></span><span>honey star</span></button>
+        </div>
+        <div class="speed-menu" aria-label="Orbit speed controls">
+          <span class="speed-label">orbit speed</span>
+          <button class="speed active" data-speed="1">slow</button>
+          <button class="speed" data-speed="1.7">fast</button>
+          <button class="speed" data-speed="2.5">rush</button>
+        </div>
+        <div class="coordinates"><span>V° 08' N</span><span class="coord-divider"></span><span>♡ 25' W</span><span class="coordinate-label">Vira's constellation</span></div>
+      </section>
+
+      <section class="notes-section" id="notes" aria-label="Notes for Vira">
+        <div class="section-heading notes-heading"><span>02</span><h2>Little notes from the universe</h2></div>
+        <div class="note-grid">
+          <button class="note-card" data-note="You make every ordinary day feel like a secret constellation."><span class="note-number">01 /</span><strong>soft light</strong><span class="note-arrow">↗</span></button>
+          <button class="note-card" data-note="Somewhere out there, the stars are taking notes from you."><span class="note-number">02 /</span><strong>star stuff</strong><span class="note-arrow">↗</span></button>
+          <button class="note-card" data-note="The universe kept one beautiful orbit just for Vira."><span class="note-number">03 /</span><strong>your orbit</strong><span class="note-arrow">↗</span></button>
+        </div>
+      </section>
+
+      <section class="gallery-section reveal-section" id="gallery" aria-label="Vira photo gallery">
+        <div class="section-heading notes-heading"><span>03</span><h2>Vira, in different light</h2></div>
+        <div class="gallery-strip">
+          <button class="gallery-photo photo-a" data-note="The softest light always finds Vira."><img src="03C8BE7C-FECF-4498-B5C5-0EEB797335BB_1_105_c.jpeg" alt="Vira in soft light" /></button>
+          <button class="gallery-photo photo-b" data-note="A little snapshot from Vira's orbit."><img src="2298F759-F0AB-40B2-8171-379B64034B9F_1_105_c.jpeg" alt="Vira's orbit snapshot" /></button>
+          <button class="gallery-photo photo-c" data-note="Proof that Vira makes every frame warmer."><img src="4098838F-2059-4D4F-AB49-FE41DBE53D04_1_105_c.jpeg" alt="Vira makes the frame warmer" /></button>
+        </div>
+      </section>
+
+      <section class="memories-section reveal-section" id="memories" aria-label="Vira memories">
+        <div class="memory-copy"><div class="section-heading notes-heading"><span>04</span><h2>Memory lane</h2></div><p>Small moments, kept in orbit forever.</p></div>
+        <div class="memory-timeline"><button class="memory-point active" data-note="The beginning of something soft."><span>01</span><strong>first light</strong></button><span class="timeline-line"></span><button class="memory-point" data-note="Every laugh became a new constellation."><span>02</span><strong>golden hour</strong></button><span class="timeline-line"></span><button class="memory-point" data-note="Still orbiting. Still choosing you."><span>03</span><strong>always</strong></button></div>
+      </section>
+
+      <section class="love-note reveal-section" aria-label="Love note for Vira">
+        <div class="love-note-inner"><span class="love-note-mark">♡</span><p id="loveNoteText">Vira, you are the kind of light the universe writes poems about.</p><button class="text-button" id="rewriteButton">rewrite the stars <span>✦</span></button></div>
+      </section>
+    </main>
+
+    <audio id="backgroundMusic" loop preload="metadata">
+      <source src="Backstreet Boys - Shape of My Heart (Lyrics).mp3" type="audio/mpeg" />
+    </audio>
+    <div class="wish-toast" id="wishToast" role="status" aria-live="polite"><span>✦</span><span id="toastMessage">Vira's wish received. The universe is listening.</span></div>
+    <script src="script.js"></script>
+  </body>
+</html>
